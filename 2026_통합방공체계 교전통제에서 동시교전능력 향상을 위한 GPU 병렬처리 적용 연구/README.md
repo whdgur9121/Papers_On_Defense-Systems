@@ -5,8 +5,6 @@
 - 발행연도: 2026
 - 저자: 신일섭, 박성하, 임창훈, 나범철
 - 학술지: 한국군사과학기술학회지 29(1)
-- DBpia: 추가 예정
-- KCI: [논문 페이지](https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003302462)
 - 읽기 상태: 미독
 - 완료 회독: 0회
 - 마지막 회독: —
